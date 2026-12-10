@@ -2,7 +2,7 @@ import time
 import random
 from azure.iot.device import IoTHubDeviceClient, Message
 
-CONNECTION_STRING = "HostName=rtfinaliothub.azure-devices.net;DeviceId=fa_sensor;SharedAccessKey=Twt1XhsRMMxsL5PeVaDBci+CcPBStDBjo1KQMV6mDUk="
+CONNECTION_STRING = ""
 
 def get_telemetry():
     return {
